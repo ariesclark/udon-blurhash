@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: bfe22b8a7ccd05445b0560e8963d540a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - _udonSharpBackingUdonBehaviour: {instanceID: 0}
+  - material: {fileID: 2100000, guid: d9fd6deaa878f0a4c96b5520739f9707, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

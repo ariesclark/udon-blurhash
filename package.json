@@ -1,0 +1,14 @@
+{
+  "name": "com.ariesclark.udonblurhash",
+  "displayName": "Udon Blurhash",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "description": "Blurhash decoder implementation using Udon & shaders for VRChat worlds.",
+  "vpmDependencies": {
+    "com.vrchat.worlds": "^3.6.x"
+  },
+  "author": {
+    "name": "Aries Clark",
+    "url": "https://ariesclark.com"
+  }
+}
